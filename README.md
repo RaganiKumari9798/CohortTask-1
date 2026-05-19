@@ -2,4 +2,4 @@
 
 ## Output
 
-![Output](output.png)
+![Output](assignment%201/output.png)
